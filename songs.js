@@ -1271,7 +1271,7 @@ window.SONGS_DATA = [
   {
     "title": "Mach a Šebestová na prázdninách",
     "song": "1. díl",
-    "artist": "Petr Nárožný, Jiří Šebestík",
+    "artist": "Nárožný Petr, Šebestík Jiří",
     "year": 1998,
     "kinds": [
       "theme",
@@ -1933,7 +1933,7 @@ window.SONGS_DATA = [
   },
   {
     "title": "Pelíšky",
-    "song": "Kde udělali …",
+    "song": "„Mě by jenom zajímalo, kde …“",
     "artist": "Kodet Jiří (jako Kraus Jindřich)",
     "year": 1999,
     "kinds": [
@@ -3183,7 +3183,7 @@ window.SONGS_DATA = [
   {
     "title": "Žofka a spol.",
     "song": "Znělka",
-    "artist": "Petr Nárožný, Jiří Šebestík",
+    "artist": "Nárožný Petr, Šebestík Jiří",
     "year": 1988,
     "kinds": [
       "theme",
@@ -4138,6 +4138,543 @@ window.SONGS_DATA = [
     "type": "series",
     "youtube": "https://youtu.be/QN9pReekXXM?si=ENvlSDI840975Rod",
     "start": 0,
+    "end": 300
+  },
+  {
+    "title": "Marečku podejte mi pero!",
+    "song": "-",
+    "artist": "Filipovský František (Lapáček)",
+    "year": 1976,
+    "kinds": [
+      "quote"
+    ],
+    "category": [
+      "adult"
+    ],
+    "type": "film",
+    "youtube": "https://youtu.be/SfnT8BGIaLU?si=ujjVGOIy_Gzh-j4l&t=36",
+    "start": 36,
+    "end": 300
+  },
+  {
+    "title": "Pelíšky",
+    "song": "„Proletáři všech zemí …“",
+    "artist": "Kodet Jiří (Kraus Jindřich)",
+    "year": 1999,
+    "kinds": [
+      "quote"
+    ],
+    "category": [
+      "adult"
+    ],
+    "type": "film",
+    "youtube": "https://youtu.be/o2mIGGTslKM?si=UToieVl3Hmy9jS9t",
+    "start": 0,
+    "end": 300
+  },
+  {
+    "title": "Jáchyme, hoď ho do stroje",
+    "song": "„A každýmu z nich jsem na této …“",
+    "artist": "Smoljak Ladislav (Karfík)",
+    "year": 1974,
+    "kinds": [
+      "quote"
+    ],
+    "category": [
+      "adult"
+    ],
+    "type": "film",
+    "youtube": "https://youtu.be/AhwEBFqFDXM?si=-YpQAfRLS4-jTpqR&t=46",
+    "start": 46,
+    "end": 300
+  },
+  {
+    "title": "Slunce, seno a jahody",
+    "song": "„Ty mlč, ty tomu tak rozumíš. …“",
+    "artist": "Růžičková Helena (Škopková Marie)",
+    "year": 1984,
+    "kinds": [
+      "quote"
+    ],
+    "category": [
+      "adult"
+    ],
+    "type": "film",
+    "youtube": "https://youtu.be/b1BXtYMFG9A?si=-vIImgz6x65De2sh&t=18",
+    "start": 18,
+    "end": 300
+  },
+  {
+    "title": "Černí baroni",
+    "song": "„Čo bolo, to bolo. Terazky …“",
+    "artist": "Landovský Pavel (mjr. Haluška)",
+    "year": 1992,
+    "kinds": [
+      "quote"
+    ],
+    "category": [
+      "adult"
+    ],
+    "type": "film",
+    "youtube": "https://youtu.be/3v9MSSqTXs8?si=7CZkQJhCoAiP-wGL&t=10",
+    "start": 10,
+    "end": 300
+  },
+  {
+    "title": "Černí baroni",
+    "song": "„A povedzte mi, Kefalin, …“",
+    "artist": "Landovský Pavel (mjr. Haluška)",
+    "year": 1992,
+    "kinds": [
+      "quote"
+    ],
+    "category": [
+      "adult"
+    ],
+    "type": "film",
+    "youtube": "https://youtu.be/F-bszmZ0V68?si=_HkvVD4_r05q4aMe&t=8",
+    "start": 8,
+    "end": 300
+  },
+  {
+    "title": "Terminátor 2: Den zúčtování",
+    "song": "„Hasta la vista, baby.“",
+    "artist": "Schwarzenegger Arnold (T-800)",
+    "year": 1991,
+    "kinds": [
+      "quote"
+    ],
+    "category": [
+      "adult"
+    ],
+    "type": "film",
+    "youtube": "https://youtu.be/LRxaXmXvjnU?si=sMJT6fpy9BhGowDG",
+    "start": 0,
+    "end": 300
+  },
+  {
+    "title": "S čerty nejsou žerty",
+    "song": "„Aaa, seber to. Zas ti to spadlo. …“",
+    "artist": "Nárožný Petr (kaprál)",
+    "year": 1985,
+    "kinds": [
+      "quote"
+    ],
+    "category": [
+      "kids",
+      "adult"
+    ],
+    "type": "film",
+    "youtube": "https://youtu.be/C5OT3PXtoQ8?si=iT-X6sF41hvE5zfC",
+    "start": 0,
+    "end": 300
+  },
+  {
+    "title": "Byl jednou jeden král",
+    "song": "„Já jsem tajtrdlík? Ty jsi …“",
+    "artist": "Burian Vlasta (Atakdále)",
+    "year": 1954,
+    "kinds": [
+      "quote"
+    ],
+    "category": [
+      "kids",
+      "adult"
+    ],
+    "type": "film",
+    "youtube": "https://youtu.be/PfJCMNqx1ok?si=xXhEuwhW8W9lY8gg",
+    "start": 0,
+    "end": 300
+  },
+  {
+    "title": "Byl jednou jeden král",
+    "song": "„Musíš poprosit. Popros. Tak já …“",
+    "artist": "Werich Jan (Já I.)",
+    "year": 1954,
+    "kinds": [
+      "quote"
+    ],
+    "category": [
+      "kids",
+      "adult"
+    ],
+    "type": "film",
+    "youtube": "https://youtu.be/7oEqvI7aZ1Q?si=bZ_YzOuQ161IHipj",
+    "start": 0,
+    "end": 300
+  },
+  {
+    "title": "Císařův pekař – Pekařův císař",
+    "song": "„Jsou bludné komety …“",
+    "artist": "Hradil Bohuš (Tycho de Brahe)",
+    "year": 1951,
+    "kinds": [
+      "quote"
+    ],
+    "category": [
+      "kids",
+      "adult"
+    ],
+    "type": "film",
+    "youtube": "https://youtu.be/8zYy9lXwumQ?si=yjesSiKO6Vtuho2U&t=112",
+    "start": 112,
+    "end": 300
+  },
+  {
+    "title": "Císařův pekař – Pekařův císař",
+    "song": "„Pánové chopte se pohárů. Ať …“",
+    "artist": "Werich Jan (Rudolf II.)",
+    "year": 1951,
+    "kinds": [
+      "quote"
+    ],
+    "category": [
+      "kids",
+      "adult"
+    ],
+    "type": "film",
+    "youtube": "https://youtu.be/8zYy9lXwumQ?si=LVl2MAticV7zmkn0&t=148",
+    "start": 148,
+    "end": 300
+  },
+  {
+    "title": "Jáchyme, hoď ho do stroje",
+    "song": "„Náš ústav, pane Hudečku, se …“",
+    "artist": "Lohniský Václav (doc. Chocholoušek)",
+    "year": 1974,
+    "kinds": [
+      "quote"
+    ],
+    "category": [
+      "adult"
+    ],
+    "type": "film",
+    "youtube": "https://youtu.be/VWPx4yXnwFU?si=mLDTLnZ7B9f87OBC",
+    "start": 0,
+    "end": 300
+  },
+  {
+    "title": "Forrest Gump",
+    "song": "„Nechcete bonbon? . …“",
+    "artist": "Hanks Tom (Forrest Gump)",
+    "year": 1994,
+    "kinds": [
+      "quote"
+    ],
+    "category": [
+      "adult"
+    ],
+    "type": "film",
+    "youtube": "https://youtu.be/T6y1BkRAH7g?si=UupxI7z7V4AfwdVq&t=19",
+    "start": 19,
+    "end": 300
+  },
+  {
+    "title": "Obecná škola",
+    "song": "„Jmenuji se: Igor Hnízdo.“",
+    "artist": "Tříska Jan (Hnízdo Igor)",
+    "year": 1991,
+    "kinds": [
+      "quote"
+    ],
+    "category": [
+      "adult"
+    ],
+    "type": "film",
+    "youtube": "https://youtu.be/GaODbzZpOG4?si=xU69MT30FqkeBWk-&t=6",
+    "start": 6,
+    "end": 300
+  },
+  {
+    "title": "Na samotě u lesa",
+    "song": "„Chčije a chčije.",
+    "artist": "Kemr Josef (Komárek Jan)",
+    "year": 1976,
+    "kinds": [
+      "quote"
+    ],
+    "category": [
+      "adult"
+    ],
+    "type": "film",
+    "youtube": "https://youtu.be/giFhuRI3j_0?si=TtLwt6MyCTYa7a_4",
+    "start": 0,
+    "end": 300
+  },
+  {
+    "title": "Dědictví aneb Kurvahošigutntág",
+    "song": "„Neznáte mapu. Neznáte …“",
+    "artist": "Černoušek Miloš (vrchní v hotelu Slavia)",
+    "year": 1992,
+    "kinds": [
+      "quote"
+    ],
+    "category": [
+      "adult"
+    ],
+    "type": "film",
+    "youtube": "https://youtu.be/N7XBBeq2pnQ?si=HMoHqmHy16rexm36&t=251",
+    "start": 251,
+    "end": 300
+  },
+  {
+    "title": "S čerty nejsou žerty",
+    "song": "„Je to rebel. Při zatýkání …“",
+    "artist": "Nárožný Petr (kaprál)",
+    "year": 1985,
+    "kinds": [
+      "quote"
+    ],
+    "category": [
+      "kids",
+      "adult"
+    ],
+    "type": "film",
+    "youtube": "https://youtu.be/k2gM1zk6lD8?si=O5ftelB_WKHVy9Qo",
+    "start": 0,
+    "end": 300
+  },
+  {
+    "title": "Pyšná princezna",
+    "song": "„Našli? Nenašli …“",
+    "artist": "Neumann Stanislav (král Půlnočního království)",
+    "year": 1952,
+    "kinds": [
+      "quote"
+    ],
+    "category": [
+      "kids",
+      "adult"
+    ],
+    "type": "film",
+    "youtube": "https://youtu.be/PJih1pmjxxE?si=3vPReGZmuJkPwMsD&t=17",
+    "start": 17,
+    "end": 300
+  },
+  {
+    "title": "Pyšná princezna",
+    "song": "Narodil se mladý švec",
+    "artist": "Čáp Bohuslav (švec)",
+    "year": 1952,
+    "kinds": [],
+    "category": [
+      "kids",
+      "adult"
+    ],
+    "type": "film",
+    "youtube": "https://youtu.be/goEjCi5TIwo?si=2f3MolMR4D_4N_Y9&t=41",
+    "start": 41,
+    "end": 300
+  },
+  {
+    "title": "Pyšná princezna",
+    "song": "Není větší potěšení nad naši krásnou zem",
+    "artist": "?",
+    "year": 1952,
+    "kinds": [],
+    "category": [
+      "kids",
+      "adult"
+    ],
+    "type": "film",
+    "youtube": "https://youtu.be/2Ho43QruN_M?si=Q0nq6AghZvAaBAio",
+    "start": 0,
+    "end": 300
+  },
+  {
+    "title": "Vrchní, prchni!",
+    "song": "„Stěrače stírají, ostřikovač …“",
+    "artist": "Bakerová Daniela (paní Pařízková)",
+    "year": 1980,
+    "kinds": [
+      "quote"
+    ],
+    "category": [
+      "adult"
+    ],
+    "type": "film",
+    "youtube": "https://youtu.be/JMIZ-jx6vQU?si=qQpCKmAjOiU8g64N",
+    "start": 0,
+    "end": 300
+  },
+  {
+    "title": "Kulový blesk",
+    "song": "„Každý tam má své místo a přesný …“",
+    "artist": "Hrušinský Rudolf (JUDr. Radosta)",
+    "year": 1978,
+    "kinds": [
+      "quote"
+    ],
+    "category": [
+      "adult"
+    ],
+    "type": "film",
+    "youtube": "https://youtu.be/hoOA5cEwW4I?si=81HRYaUZk_3fp4VZ",
+    "start": 0,
+    "end": 300
+  },
+  {
+    "title": "Kulový blesk",
+    "song": "„Nezlobte se, že Vás obtěžuju. …“",
+    "artist": "Ježková Milada (Jechová Anežka)",
+    "year": 1978,
+    "kinds": [
+      "quote"
+    ],
+    "category": [
+      "adult"
+    ],
+    "type": "film",
+    "youtube": "https://youtu.be/O-t0WiiQg48?si=Zm0Xs845uUZahBRj",
+    "start": 0,
+    "end": 300
+  },
+  {
+    "title": "Jak dostat tatínka do polepšovny",
+    "song": "„Je, co to je, …“",
+    "artist": "Nárožný Petr (pošťák Fanda)",
+    "year": 1978,
+    "kinds": [
+      "quote"
+    ],
+    "category": [
+      "kids",
+      "adult"
+    ],
+    "type": "film",
+    "youtube": "https://youtu.be/_Y7FHp9LXPs?si=7Jr8uFI_PSBSyL9L&t=19",
+    "start": 19,
+    "end": 300
+  },
+  {
+    "title": "Vesničko má středisková",
+    "song": "„Před bouřkou, když klesne ...“",
+    "artist": "Lír Jiří (Rambousek Bedřich) a Hrušinský Rudolf (MUDr. Skružný)",
+    "year": 1985,
+    "kinds": [
+      "quote"
+    ],
+    "category": [
+      "adult"
+    ],
+    "type": "film",
+    "youtube": "https://youtu.be/VfanoeNpj3w?si=ItF2ggP1GvLEGVVi&t=6",
+    "start": 6,
+    "end": 300
+  },
+  {
+    "title": "Slavnosti sněženek",
+    "song": "„To je dost, žes nás taky jednou …“",
+    "artist": "Holišová Blažena (paní Francová)",
+    "year": 1983,
+    "kinds": [
+      "quote"
+    ],
+    "category": [
+      "adult"
+    ],
+    "type": "film",
+    "youtube": "https://youtu.be/mg3m_n9AoJA?si=ZGSS3x8mzjYZffMI",
+    "start": 0,
+    "end": 300
+  },
+  {
+    "title": "Ecce homo Homolka",
+    "song": "„Hergot mami. Neříkej mi …“",
+    "artist": "Husák František (syn Ludva), Šebánek Josef (děda  Homolka)",
+    "year": 1969,
+    "kinds": [
+      "quote"
+    ],
+    "category": [
+      "adult",
+      "old"
+    ],
+    "type": "film",
+    "youtube": "https://youtu.be/8GyIQVIDiBc?si=7yv8n0G6kwG5p7R_",
+    "start": 0,
+    "end": 300
+  },
+  {
+    "title": "Léto s kovbojem",
+    "song": "„Cecilka? Vy ji znáte? Já tady …“",
+    "artist": "Hanzlík Jaromír (Mácháček Jan), Kolářová Daniela (Doubravka)",
+    "year": 1976,
+    "kinds": [
+      "quote"
+    ],
+    "category": [
+      "adult"
+    ],
+    "type": "film",
+    "youtube": "https://youtu.be/f2s1toE2hrI?si=Waw7aHWVWf9Vs7iq&t=4",
+    "start": 4,
+    "end": 300
+  },
+  {
+    "title": "Sněženky a machři",
+    "song": "Haló, haló tady Brťka. …“",
+    "artist": "Kopta Václav (Převrátil Radek), Marek Pavel (Brťka Vláďa)",
+    "year": 1983,
+    "kinds": [
+      "quote"
+    ],
+    "category": [
+      "adult"
+    ],
+    "type": "film",
+    "youtube": "https://youtu.be/0X_xmuyvTWU?si=CHdkkGtRC38MpjMH&t=20",
+    "start": 20,
+    "end": 300
+  },
+  {
+    "title": "Účastníci zájezdu",
+    "song": "„A za 3) to nejdůležitější …“",
+    "artist": "Liška Pavel (řidič Karel)",
+    "year": 2006,
+    "kinds": [
+      "quote"
+    ],
+    "category": [
+      "adult"
+    ],
+    "type": "film",
+    "youtube": "https://youtu.be/ZUV01kofDUM?si=SMJmEX_neabC3Iai&t=53",
+    "start": 53,
+    "end": 300
+  },
+  {
+    "title": "Škola základ života",
+    "song": "„Ja. Was? Nein. …“",
+    "artist": "Kreuzmann František (Prof. Lejsal), Pešek Ladislav (Čuřil Áda),",
+    "year": 1938,
+    "kinds": [
+      "quote"
+    ],
+    "category": [
+      "adult",
+      "old"
+    ],
+    "type": "film",
+    "youtube": "https://youtu.be/b1dfTdE-r3M?si=k2O6HqHDkq4f-zK_&t=81",
+    "start": 81,
+    "end": 300
+  },
+  {
+    "title": "Škola základ života",
+    "song": "„Pane profesore, on se ve všem …“",
+    "artist": "Baldová Zdeňka (paní Živná), Kreuzmann František (prof. Lejsal)",
+    "year": 1938,
+    "kinds": [
+      "quote"
+    ],
+    "category": [
+      "adult",
+      "old"
+    ],
+    "type": "film",
+    "youtube": "https://youtu.be/8-zBHoxbKJY?si=MkWINlWI9dmBEF22&t=89",
+    "start": 89,
     "end": 300
   }
 ];
