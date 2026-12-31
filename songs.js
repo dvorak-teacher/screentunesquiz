@@ -4676,5 +4676,56 @@ window.SONGS_DATA = [
     "youtube": "https://youtu.be/8-zBHoxbKJY?si=MkWINlWI9dmBEF22&t=89",
     "start": 89,
     "end": 300
+  },
+  {
+    "title": "Hrdinný kapitán Korkoran",
+    "song": "Když jsem sloužil u maríny",
+    "artist": "Burian Vlasta, Setleři a sbor",
+    "year": 1934,
+    "kinds": [
+      "song"
+    ],
+    "category": [
+      "adult",
+      "old"
+    ],
+    "type": "film",
+    "youtube": "https://youtu.be/dF_heqCtdmw?si=6r8Uz-1QT9XqBSFs",
+    "start": 0,
+    "end": 300
+  },
+  {
+    "title": "Holka nebo kluk",
+    "song": "Dejte si radit",
+    "artist": "Mandlová Adina",
+    "year": 1938,
+    "kinds": [
+      "song"
+    ],
+    "category": [
+      "adult",
+      "old"
+    ],
+    "type": "film",
+    "youtube": "https://youtu.be/5D1gSB7MrT4?si=0YP60G1h_wUiOzqM",
+    "start": 0,
+    "end": 300
+  },
+  {
+    "title": "To neznáte Hadimršku",
+    "song": "To neznáte Hadimršku",
+    "artist": "Valentová Meda",
+    "year": 1931,
+    "kinds": [
+      "song"
+    ],
+    "category": [
+      "adult",
+      "old"
+    ],
+    "type": "film",
+    "youtube": "https://youtu.be/7sDi8enuc7Y?si=pfyvG14QxtfFn8Mm&t=80",
+    "start": 80,
+    "end": 300
   }
 ];
